@@ -18,7 +18,7 @@ I use **Python, SQL, Power BI, Excel and MATLAB** to analyse data, develop dashb
 
 My interests include **data analytics, business intelligence, machine learning and scientific programming**.
 
-**Open to:** Junior Data Scientist | Data Analyst | Graduate Analyst 
+**Open to:** Junior Data Scientist | Data Analyst | Graduate Analyst | Business Analyst
 
 **Location:** South Africa | Open to Remote Opportunities
 
