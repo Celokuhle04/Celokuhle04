@@ -62,7 +62,7 @@ Interactive analysis of South African retail trade data (2005–2025).
 
 [View Repository](https://github.com/Celokuhle04/SA-Retail-Dashboard-Power-BI)
 
-`Power BI` `DAX` `Retail Analytics` `Data Visualization`
+`Power BI` `DAX` `Retail Analytics` `Data Visualisation`
 
 ---
 
@@ -74,7 +74,7 @@ A desktop personal finance application developed to help users manage their fina
 
 [View Repository](https://github.com/Celokuhle04/personal_finance_tracker)
 
-`Python` `Flet` `Matplotlib` `JSON` `Data Visualization`
+`Python` `Flet` `Matplotlib` `JSON` `Data Visualisation`
 
 ---
 
@@ -89,13 +89,13 @@ A desktop personal finance application developed to help users manage their fina
 
 **Development:** Git • GitHub • Streamlit • Docker • Linux • Flet • VS Code
 
-**Mathematics & Computing:** Mathematical Modeling • Optimisation • Numerical Methods • MATLAB • LaTex
+**Mathematics & Computing:** Mathematical Modelling • Optimisation • Numerical Methods • MATLAB • LaTex
 
 ---
 
 ### 🎓 Education
 
-- **BSc Honours Mathematics – Completed (2026), Awaiting Final Results** – University of Fort Hare  
+- **BSc Honours Mathematics – Completed (2026)** – University of Fort Hare  
   Research: Fuzzy Set Theory and its Applications to Modern Data Analysis.
 - **BSc Mathematics & Chemistry (2025)** – University of Fort Hare.
 
