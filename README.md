@@ -95,15 +95,16 @@ A desktop personal finance application developed to help users manage their fina
 
 ### 🎓 Education
 
-- **BSc Honours Mathematics – Completed (2026)** – University of Fort Hare  
+- **BSc Honours Mathematics (2026)** – University of Fort Hare  
   Research: Fuzzy Set Theory and its Applications to Modern Data Analysis.
 - **BSc Mathematics & Chemistry (2025)** – University of Fort Hare.
 
 ---
 
 ### 🏅 Certifications & Professional Development
+
 - ** The App Academy Digital Entrepreneurial Development Skills Programme - Johannesburg Business School | FNB App
-Academy | 2026 
+Academy | 2026 **
   
 - **CHPC-NITheCS Coding Summer School (2026)** — Centre for High Performance Computing
   - Scientific Computing
