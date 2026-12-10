@@ -103,13 +103,11 @@ A desktop personal finance application developed to help users manage their fina
 
 ### 🏅 Certifications & Professional Development
 
-- **The App Academy Digital Entrepreneurial Development Skills Programme - Johannesburg Business School | FNB App
+- **The App Academy Digital Entrepreneurial Development Skills Programme — Johannesburg Business School | FNB App
 Academy | 2026**
   
-- **CHPC-NITheCS Coding Summer School (2026)** — Centre for High Performance Computing
-  - Scientific Computing
-  - High-Performance Computing
-    
+- **CHPC-NITheCS Coding Summer School — Centre for High Performance Computing | 2026**
+
 ---
 
 ## 📫 Connect With Me
