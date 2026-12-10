@@ -97,7 +97,8 @@ A desktop personal finance application developed to help users manage their fina
 
 - **BSc Honours Mathematics – University of Fort Hare | 2026**
 
-Research: Fuzzy Set Theory and its Applications to Modern Data Analysis.
+   **Research: Fuzzy Set Theory and its Applications to Modern Data Analysis.**
+
 - **BSc Mathematics & Chemistry – University of Fort Hare | 2025**
 
 ---
