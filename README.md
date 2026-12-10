@@ -12,7 +12,7 @@ SQL • Python • Power BI • Data Analytics • Mathematics • Machine Learn
 
 ### 👨‍💻 About Me
 
-BSc Honours Mathematics candidate at the University of Fort Hare, having completed my Honours academic year and currently awaiting final results.
+BSc Honours Mathematics graduate at the University of Fort Hare.
 
 I use **Python, SQL, Power BI, Excel and MATLAB** to analyse data, develop dashboards and build practical applications.
 
