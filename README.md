@@ -2,9 +2,9 @@
 
 ### Hi 👋, I'm Celokuhle Sandise Ntete
 
-#### Junior Data Analyst | BSc Honours Mathematics | Aspiring Data Scientist
+#### Junior Data Analyst | BSc Honours Mathematics
 
-SQL • Python • Power BI • Data Analytics • Mathematics • Machine Learning 
+SQL • Python • Power BI • Excel • Data Analytics • Mathematics • Machine Learning 
 
 </div>
 
