@@ -4,7 +4,7 @@
 
 #### Junior Data Analyst | BSc Honours Mathematics
 
-SQL • Python • Power BI • Excel • Data Analytics • Mathematics • Machine Learning 
+SQL • Python • Power BI • Excel • Data Analytics • Business Intelligence • Mathematics
 
 </div>
 
