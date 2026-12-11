@@ -2,7 +2,7 @@
 
 ### Hi 👋, I'm Celokuhle Sandise Ntete
 
-#### Junior Data Analyst | Aspiring Data Scientist | BSc Honours Mathematics
+#### Junior Data Analyst | BSc Honours Mathematics | Aspiring Data Scientist
 
 SQL • Python • Power BI • Data Analytics • Mathematics • Machine Learning 
 
@@ -18,9 +18,9 @@ I use **Python, SQL, Power BI, Excel and MATLAB** to analyse data, develop dashb
 
 My interests include **data analytics, business intelligence, machine learning and scientific programming**.
 
-**Open to:** Junior Data Analyst | Junior Data Scientist | Graduate Analyst | Business Analyst
+**Open to:** Junior Data Analyst | Graduate Analyst | Business Analyst | Junior Data Scientist
 
-**Location:** South Africa | Open to Remote Opportunities
+**Location:** Matatiele, Eastern Cape, South Africa | Open to Relocation and Remote Opportunities
 
 ---
 
