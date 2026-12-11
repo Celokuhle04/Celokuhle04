@@ -20,7 +20,7 @@ My interests include **data analytics, business intelligence, machine learning a
 
 **Open to:** Junior Data Analyst | Graduate Analyst | Business Analyst | Junior Data Scientist
 
-**Location:** Matatiele, Eastern Cape, South Africa | Open to Relocation and Remote Opportunities
+**Location:** Matatiele, Eastern Cape, South Africa | Open to relocation and remote opportunities
 
 ---
 
